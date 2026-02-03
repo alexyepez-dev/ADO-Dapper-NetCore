@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Ado.Dapper.Api/Ado.Dapper.Api.csproj" />
+  </Folder>
+</Solution>
